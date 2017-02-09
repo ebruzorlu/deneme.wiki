@@ -2,8 +2,9 @@ Welcome to CmpE 352 offered at Bogazici University in Spring 2017 semester. We a
 [Agoz17](https://github.com/Agoz17)
 [Melihmutlu](https://github.com/Melihmutlu)
 [Sevgicansalih](https://github.com/Sevgicansalih)
-Fatihmehmetkiris
-Ahmetcihat
-Seckintayfun
-Cagdastombul
-Thetytoalba
+[Fatihmehmetkiris](https://github.com/Fatihmehmetkiris)
+[Ahmetcihat](https://github.com/Ahmetcihat)
+[Seckintayfun](https://github.com/Seckintayfun)
+[Cagdastombul](https://github.com/Cagdastombul)
+[Thetytoalba](https://github.com/Thetytoalba)
+[akinarpacioglu](https://github.com/akinarpacioglu)
